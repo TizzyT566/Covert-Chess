@@ -2,6 +2,10 @@
 
 A 3D chess variant written in C# with SDL2 and fixed-function OpenGL — no game engine and no NuGet packages. Covert Chess adds **Infiltrees**: movable, non-capturing portal rings that extend piece movement and change how the board is controlled.
 
+<p align="center">
+  <img src="assets/game_board.png" alt="Covert Chess board — 10×10 grid with ivory and ink-blue pieces and corner Infiltree rings" width="820">
+</p>
+
 | | |
 |---|---|
 | **Board** | 10 × 10 |
@@ -15,6 +19,10 @@ A 3D chess variant written in C# with SDL2 and fixed-function OpenGL — no game
 Covert Chess is a local two-player (or vs-AI) chess variant played on a 10×10 board. Each side controls **Infiltrees** — low hoops that lie flat on the board, starting in the four corners, two per side. An Infiltree moves like a queen *and* a knight, cannot capture or be captured, and doubles as a **teleport portal**: a piece that enters one of its own side's rings emerges from that side's paired ring and continues its move in the same direction.
 
 That single mechanic pulls ordinary chess principles in new directions — king safety now has to account for portal relocation, a bishop can threaten from across the board, and disabling an enemy-occupied ring becomes a defensive resource.
+
+<p align="center">
+  <img src="assets/main_menu.png" alt="Covert Chess start menu with Play AI, Play Human, Options, and Exit" width="640">
+</p>
 
 ## Gameplay
 
@@ -53,6 +61,12 @@ All five default to **on** (`GameOptions` in [`ChessRules.cs`](ChessRules.cs)) a
 Checkmate takes precedence over the repetition and move-clock draws.
 
 ### AI opponents
+
+Pick an opponent and your side from the AI setup screen, then start the game:
+
+<p align="center">
+  <img src="assets/challenge_ai.png" alt="Play against AI setup screen — difficulty selection (Easy, Medium, Hard) and side choice (White or Black)" width="640">
+</p>
 
 [`ChessAi.cs`](ChessAi.cs):
 
