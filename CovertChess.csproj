@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>CovertChess</RootNamespace>
+    <AssemblyName>CovertChess</AssemblyName>
+    <Title>Covert Chess</Title>
+    <Product>Covert Chess</Product>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="lib\SDL2.dll">
+      <TargetPath>SDL2.dll</TargetPath>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </None>
+  </ItemGroup>
+  <!-- Keep standalone helper/test projects out of the main compilation. -->
+  <ItemGroup>
+    <Compile Remove="diag\**" />
+    <Compile Remove="pixcheck\**" />
+    <Compile Remove="logictest\**" />
+    <Compile Remove="rendertest\**" />
+  </ItemGroup>
+</Project>

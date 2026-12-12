@@ -1,0 +1,53 @@
+# Build results
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+[Ll]og/
+publish/
+*.obj
+*.exe
+*.dll
+*.pdb
+*.cache
+
+# Don't ignore the SDL2 runtime dependency (copied to output via CovertChess.csproj)
+!lib/SDL2.dll
+!lib/README-SDL.txt
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.DotSettings.user
+
+# NuGet
+*.nupkg
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Test results
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+coverage*.json
+coverage*.xml
+
+# Helper test projects (development-only, kept out of the published repo)
+logictest/
+rendertest/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+screenshot*.png
+*.zip
